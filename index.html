@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="manifest" href="./app.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <title>Gestione Lavoro</title>
+  <script async src="https://accounts.google.com/gsi/client"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Gestione Lavoro</h1>
+    <p id="backup-date" class="date">Nessun backup importato</p>
+    <button id="connect" type="button" disabled>Collega Google Drive</button>
+    <p id="status" role="status"></p>
+    <section id="search-panel" hidden aria-label="Ricerca">
+      <label for="query">Cerca in Gestione Lavoro</label>
+      <input id="query" type="search" placeholder="Parola, frase, nome o indirizzo" autocomplete="off">
+      <p id="summary" class="muted" aria-live="polite"></p>
+      <ol id="results"></ol>
+      <button id="forget" type="button" class="secondary">Rimuovi copia dall’iPhone</button>
+    </section>
+  </main>
+</body>
+</html>
