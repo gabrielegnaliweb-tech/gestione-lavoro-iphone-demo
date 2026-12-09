@@ -1,4 +1,4 @@
-import { configured, initGoogle, locateBackup, downloadBackup } from './drive.js';
+import { configured, initGoogle, locateBackup, downloadBackup } from './drive.js?v=drive-1';
 import { cache, validSnapshot, dateLabel, normalized, findMatches } from './archive.js';
 
 const elements = Object.fromEntries(
@@ -170,7 +170,7 @@ async function start() {
 
 start();
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch(() => {
+  navigator.serviceWorker.register('./sw.js?v=drive-1').catch(() => {
     elements.status.textContent = 'Disponibilità offline dell’interfaccia da verificare.';
   });
 }

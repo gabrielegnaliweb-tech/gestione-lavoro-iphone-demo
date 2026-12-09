@@ -1,4 +1,4 @@
-import { googleClientId } from './config.js';
+import { googleClientId } from './config.js?v=drive-1';
 
 const scope = 'https://www.googleapis.com/auth/drive.appdata';
 const fileName = 'gestione-lavoro-mobile.json';
